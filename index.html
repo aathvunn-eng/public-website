@@ -1,12 +1,110 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Hello World</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aathvunn | Coming Soon</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Inter:wght@300;400&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: #F8F4ED;
+            color: #2C2420;
+            font-family: "Inter", sans-serif;
+        }
+
+        .container {
+            text-align: center;
+            padding: 40px;
+        }
+
+        .brand {
+            font-family: "Cormorant Garamond", serif;
+            font-size: 76px;
+            letter-spacing: 12px;
+            font-weight: 400;
+            margin-bottom: 25px;
+        }
+
+        .line {
+            width: 80px;
+            height: 1px;
+            background: #B08D57;
+            margin: 0 auto 30px;
+        }
+
+        .message {
+            font-size: 15px;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            font-weight: 300;
+            color: #6D5B4B;
+        }
+
+        .subtext {
+            margin-top: 35px;
+            font-family: "Cormorant Garamond", serif;
+            font-size: 24px;
+            font-weight: 300;
+            color: #4A3A30;
+        }
+
+        .footer {
+            position: absolute;
+            bottom: 35px;
+            font-size: 12px;
+            letter-spacing: 3px;
+            color: #9B8975;
+            text-transform: uppercase;
+        }
+
+        @media(max-width:600px) {
+            .brand {
+                font-size: 48px;
+                letter-spacing: 8px;
+            }
+
+            .subtext {
+                font-size: 20px;
+            }
+        }
+    </style>
 </head>
+
 <body>
-    <h1>Hello, World!</h1>
-    <p>My first website hosted on Render.</p>
+
+    <div class="container">
+
+        <div class="brand">
+            AATHVUNN
+        </div>
+
+        <div class="line"></div>
+
+        <div class="message">
+            Something timeless is taking shape
+        </div>
+
+        <div class="subtext">
+            A new expression of individuality is arriving soon.
+        </div>
+
+    </div>
+
+    <div class="footer">
+        Crafted with intention
+    </div>
+
 </body>
 </html>
